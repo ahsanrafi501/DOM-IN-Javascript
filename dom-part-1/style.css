@@ -1,0 +1,29 @@
+h1{
+    color: blue;
+    background-color: yellow;
+}
+
+body{
+    background-color: pink;
+}
+
+button{
+    background-color: blue;
+    color: white;
+}
+
+.domClass{
+    font-weight: 800;
+}
+
+.box{
+    height: 100px;
+    width: 100px;
+    border: 1px solid black;
+    background-color: blue;
+    color: white;
+    border-radius: 15px;
+    text-align: center;
+    padding: 25px;
+    margin-bottom: 24px;
+}
